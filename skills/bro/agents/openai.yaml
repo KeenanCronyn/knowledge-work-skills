@@ -1,0 +1,7 @@
+interface:
+  display_name: Bro
+  short_description: Restate the last message in plain human language, with no jargon.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false

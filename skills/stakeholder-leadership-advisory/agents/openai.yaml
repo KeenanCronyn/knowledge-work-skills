@@ -1,0 +1,7 @@
+interface:
+  display_name: Stakeholder & Leadership Advisory
+  short_description: Build alignment, secure decisions and navigate difficult conversations.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

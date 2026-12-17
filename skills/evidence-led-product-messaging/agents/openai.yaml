@@ -1,0 +1,8 @@
+interface:
+  display_name: Evidence-Led Product Messaging
+  short_description: Build evidence-led PMM messaging from customer jobs, current
+    ways, problems, capabilities, value and proof.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

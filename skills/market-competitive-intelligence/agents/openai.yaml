@@ -1,0 +1,8 @@
+interface:
+  display_name: Market & Competitive Intelligence
+  short_description: Research markets and competitors, verify signals and turn evidence
+    into action.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

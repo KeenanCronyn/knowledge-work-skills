@@ -1,0 +1,7 @@
+interface:
+  display_name: Teach
+  short_description: Build a mental model of how and why things work
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,9 @@
+interface:
+  display_name: Grilling
+  short_description: Grill the user relentlessly about a plan, decision, or idea.
+    Use when the user wants to stress-test their thinking, or uses any 'grill' trigger
+    phrases.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

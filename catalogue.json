@@ -1,0 +1,189 @@
+[
+  {
+    "id": "architect",
+    "title": "Architect",
+    "category": "Thinking & decisions",
+    "purpose": "Design the shape of substantial work before implementing it.",
+    "example": "Architect a six-week customer research project with two researchers and a leadership review.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Adaptation",
+    "changes": "Retains grounding, competing designs, synthesis and redesign; replaces types and modules with workstreams, handoffs and acceptance criteria. Design first; implementation requires an explicit request.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "arena",
+    "title": "Arena",
+    "category": "Thinking & decisions",
+    "purpose": "Develop competing complete approaches and synthesise a coherent winner.",
+    "example": "Run Arena on three genuinely different approaches to a product launch plan.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Adaptation",
+    "changes": "Retains the shared task, rubric, cross-judging, base selection, compatible grafts and final verification. Uses real parallel candidates only when supported; otherwise labels sequential attempts. Adds business evidence and hard gates.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "bro",
+    "title": "Bro",
+    "category": "Communication & learning",
+    "purpose": "Restate the last answer in ordinary human language.",
+    "example": "Use Bro on your last answer.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Close port",
+    "changes": "Preserves the installed instruction body; adapts metadata and packaging. Explicit-only preference remains host-dependent.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "grilling",
+    "title": "Grilling",
+    "category": "Thinking & decisions",
+    "purpose": "Challenge your thinking one decision frontier at a time.",
+    "example": "Grill me on my plan to introduce a new subscription tier.",
+    "credit": "Matt Pocock / Skills",
+    "type": "Close port with portability fix",
+    "changes": "Retains branching decision rounds, recommended answers, fact versus decision split and confirmation before execution. Adds a capability-aware research fallback in place of mandatory sub-agent dispatch.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "interrogate",
+    "title": "Interrogate",
+    "category": "Thinking & decisions",
+    "purpose": "Adversarially review and verify weaknesses in an existing work product.",
+    "example": "Interrogate this proposal; distinguish proven problems from possible risks.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Adaptation",
+    "changes": "Retains adversarial rubric, review synthesis, evidence checks and action/consider/noted/dismissed disposition. Replaces mandatory code and multi-model review with transparent knowledge-work passes; adds evidence audit, pre-mortem and stakeholder review.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "recall",
+    "title": "Recall",
+    "category": "Planning & continuity",
+    "purpose": "Recover scoped project state, decisions and next action from authorised records.",
+    "example": "Recall our project, separate confirmed decisions from proposals and give me a handoff.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Adaptation",
+    "changes": "Retains working/shared record distinction and concise state capsule. Replaces local transcripts, Git and parallel miners with available authorised sources. Adds catch-up, convergence and handoff modes, and no automatic memory writes.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "reflect",
+    "title": "Reflect",
+    "category": "Planning & continuity",
+    "purpose": "Turn repeated corrections and lessons into proposed durable workflow improvements.",
+    "example": "Reflect on this project and propose reusable safeguards; do not edit anything yet.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Adaptation",
+    "changes": "Retains durability filter and accepted/rejected/backlog decision gate; incorporates Correct and Automate-me. Removes mandatory transcript paths, agent runners and automatic tracker changes.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "reframe",
+    "title": "Reframe",
+    "category": "Communication & learning",
+    "purpose": "Find precise expert vocabulary and useful analogies from adjacent fields.",
+    "example": "Use Reframe to improve how I describe this customer feedback workflow.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Close port",
+    "changes": "Preserves installed instructions; adjusts metadata, packaging and public icon. Requires verified examples and cross-field analogies.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "sharpen",
+    "title": "Sharpen",
+    "category": "Communication & learning",
+    "purpose": "Improve a task by adding depth, evidence and verification rather than scope.",
+    "example": "Sharpen my prompt for evaluating a competitive claim.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Close port",
+    "changes": "Preserves installed instructions and distinction between experimental choices and user-owned decisions; adjusts metadata, packaging and public icon.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "teach",
+    "title": "Teach",
+    "category": "Communication & learning",
+    "purpose": "Build a mental model of what, how and why, at the learner's pace.",
+    "example": "Teach me how API integrations work, then check my understanding.",
+    "credit": "Pstack / Lauren Tan",
+    "type": "Adaptation",
+    "changes": "Combines the how and why logic without required companion skills; adds progressive tutoring, optional teach-back, example boundaries and confidence language.",
+    "provenance": "SOURCE.md"
+  },
+  {
+    "id": "strategic-thinking",
+    "title": "Strategic Thinking",
+    "category": "Thinking & decisions",
+    "purpose": "Choose the smallest useful reasoning framework for a decision or problem.",
+    "example": "Use Strategic Thinking to diagnose our options and identify what must be true.",
+    "credit": "Jonathan Prisant / Product on Purpose; Wondel.ai; Richard Rumelt",
+    "type": "Synthesis",
+    "changes": "Curates 13 methods from the Thinking Framework Skills catalogue plus Rumelt's strategy kernel; selects typically one or two, retains source evidence grades and uncertainty, provides original knowledge-work procedures. Not a full catalogue import.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "customer-buyer-research",
+    "title": "Customer & Buyer Research",
+    "category": "Product & business",
+    "purpose": "Plan discovery and synthesise evidence about users, buyers and buying decisions.",
+    "example": "Design a buyer research plan for a complex B2B service and identify what we need to validate.",
+    "credit": "Paweł Huryn; Wondel.ai; Refound AI; Anthropic; Teresa Torres; Rob Fitzpatrick; Clayton Christensen; Bob Moesta",
+    "type": "Synthesis",
+    "changes": "Extends product discovery and interviewing into enterprise buying groups, switching, participant-level synthesis, research ethics, sampling, evidence registers and validation. No proprietary interview templates or fixed sample counts.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "gtm-launch-management",
+    "title": "GTM & Launch Management",
+    "category": "Product & business",
+    "purpose": "Plan proportionate launches, readiness gates, sales enablement and adoption.",
+    "example": "Build a go-to-market plan for a phased B2B service launch, separating readiness from activation.",
+    "credit": "Paweł Huryn; Corey Haines; Wondel.ai; Geoffrey A. Moore; Anthropic",
+    "type": "Synthesis",
+    "changes": "Combines market and motion choices with staged readiness, whole-offer and service delivery, partner and installed-base motions, evidence gates, sales enablement and adoption. Replaces universal launch schedules with context-dependent decisions.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "market-competitive-intelligence",
+    "title": "Market & Competitive Intelligence",
+    "category": "Product & business",
+    "purpose": "Turn grounded market and competitor evidence into decisions and field guidance.",
+    "example": "Build a dated competitor profile and identify where our evidence is too weak for comparative claims.",
+    "credit": "Paweł Huryn; Corey Haines; Anthropic; Matt Van Horn; Refound AI",
+    "type": "Synthesis",
+    "changes": "Adds scope-aware market boundaries, dated changes, evidence and claim gates, buyer signals and enterprise delivery differences. Does not ship or execute the Last30Days engine or its API-dependent tools.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "pricing-commercialisation",
+    "title": "Pricing & Commercialisation",
+    "category": "Product & business",
+    "purpose": "Design and validate commercial models, pricing, packaging and economics.",
+    "example": "Develop a commercial model for a new B2B service with transparent cost and adoption scenarios.",
+    "credit": "Paweł Huryn; Corey Haines; Wondel.ai; Madhavan Ramanujam; Georg Tacke; Refound AI",
+    "type": "Synthesis",
+    "changes": "Separates objective, payer, route, package, metric, mechanics and price. Extends SaaS methods to enterprise services, indirect value capture, unit economics, governance and conditional validation.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "stakeholder-leadership-advisory",
+    "title": "Stakeholder & Leadership Advisory",
+    "category": "Planning & continuity",
+    "purpose": "Build alignment, clarify decisions and prepare difficult conversations.",
+    "example": "Help me prepare a decision meeting with teams that have competing priorities.",
+    "credit": "Paweł Huryn; Matt Pocock; Refound AI; Anthropic; Atlassian; Bain & Company; Harvard Program on Negotiation",
+    "type": "Synthesis",
+    "changes": "Extends mapping and meeting methods into issue-specific authority, evidence-limited stance, decision rights, negotiation, fair escalation and follow-through. Avoids inferred motives, fixed stakeholder scores and invented agreement.",
+    "provenance": "references/sources.md"
+  },
+  {
+    "id": "evidence-led-product-messaging",
+    "title": "Evidence-Led Product Messaging",
+    "category": "Product & business",
+    "purpose": "Build messaging from customer jobs, recognisable current ways, capabilities, value and proof.",
+    "example": "Turn this feature list into an evidence-led proposition and a proof plan.",
+    "credit": "Keenan Cronyn; broader Jobs to Be Done and value-based messaging traditions",
+    "type": "Original methodology / public adaptation",
+    "changes": "Retains the full customer-to-proof chain, current-way diagnosis, core + spokes, claim maturity and reusable proposition deck patterns. Removes private context and voice dependencies; neutralises sector-specific examples.",
+    "provenance": "SOURCE.md"
+  }
+]

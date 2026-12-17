@@ -1,0 +1,24 @@
+# Sources, provenance and limitations
+
+This is an independently authored knowledge-work synthesis for ChatGPT, not an exact port or a reproduction of books, proprietary research templates, podcast transcripts or source repositories. The public sources below were consulted during the build (2026-12-03); links may change. Their concepts inform original procedures and examples; no underlying proprietary content is bundled. Evidence for an interviewing or strategic method should not be confused with evidence that AI-assisted application improves business outcomes.
+
+| Source | Used for | Scope / limitation |
+|---|---|---|
+| [Paweł Huryn, PM product discovery catalogue](https://github.com/phuryn/pm-skills/tree/main/pm-product-discovery) and [discovery workflow](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/commands/discover.md) | Assumption identification, impact/uncertainty prioritisation, experiment selection | Product-discovery framing adapted to enterprise buyer and PMM decisions; not a mandatory end-to-end product process. |
+| [Interview script](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/interview-script/SKILL.md) and [summarize interview](https://github.com/phuryn/pm-skills/blob/main/pm-product-discovery/skills/summarize-interview/SKILL.md) | Interview guide and per-case extraction | Source templates not copied; preserve real facts and traceable evidence, not automatic workspace saving. |
+| [Wondel, Mom Test](https://github.com/wondelai/skills/blob/main/mom-test/SKILL.md), based on Rob Fitzpatrick's *The Mom Test* | Non-leading discovery, concrete past experience, listening and commitments | Practitioner guidance; no numerical conversation score or fixed talk-time ratio, no pressure for commitments. |
+| [Wondel, Jobs to Be Done](https://github.com/wondelai/skills/blob/main/jobs-to-be-done/SKILL.md), based on Clayton Christensen's *Competing Against Luck* | Circumstances and progress, alternatives, switching forces and timeline | Interpretive framework, not a validated universal causal model; adapted for multi-actor enterprise decisions. Four-forces switch analysis also draws on the broader switch-interview tradition associated with Bob Moesta and collaborators. |
+| [Refound AI, Discovery pack](https://refoundai.com/lenny-skills/bots/discovery/) and [Lenny's Product Skills](https://github.com/RefoundAI/lenny-skills) | Past behaviour, decision-first discovery, small useful tests and research cadence | Consulted public descriptions only. The repository's MIT licence covers structure/organisation, not the underlying newsletter, podcast material and contributor intellectual property. No quotes, transcripts or proprietary templates reproduced. No fixed interview count. |
+| [Anthropic, synthesize-research](https://github.com/anthropics/knowledge-work-plugins/blob/main/product-management/skills/synthesize-research/SKILL.md) | Cross-source thematic coding, participant-level frequency, triangulation, contradictions and bounded research findings | Adapted rather than copying command files; no Claude connector assumptions or automatic persona creation. |
+| [Teresa Torres, Interview Snapshot](https://www.producttalk.org/interview-snapshot/) | Separation of single-case and cross-case learning, ongoing evidence reuse | Original article consulted for the method; no proprietary snapshot template reproduced, no compulsory weekly cadence. |
+
+## Adaptation choices
+
+- The seven workflow references, source ledger, enterprise role map, privacy restrictions, sampling checks, denominator rules, test cards and acceptance cases are original instructions written for this package. They supplement the sources rather than claiming empirical validation.
+- No third-party code, external API credentials, connector-specific commands, proprietary research content or executable upstream scripts are included. All findings depend on authorised evidence available at runtime.
+- No mandatory number of interviews, scores, benchmark conversion rates or assumed buying-group composition. Research quality depends on purpose, design, coverage, evidence and context; saturation and statistical claims require supporting evidence.
+- Licences consulted: [Huryn MIT](https://github.com/phuryn/pm-skills/blob/main/LICENSE), [Wondel MIT](https://github.com/wondelai/skills/blob/main/LICENSE), [Anthropic Apache-2.0](https://github.com/anthropics/knowledge-work-plugins/blob/main/LICENSE). See ../licenses/README.md for notices and scope. Licence notices do not imply permission to republish underlying books or separately owned research content.
+
+## Public edition preparation
+
+The public candidate preserves upstream attribution and existing notices. The icon is newly drawn using simple geometry; it is not the installed or upstream icon. Optional UI metadata has been normalised. These changes do not imply upstream endorsement or licence clearance for new contributions.

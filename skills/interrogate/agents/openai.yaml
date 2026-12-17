@@ -1,0 +1,7 @@
+interface:
+  display_name: Interrogate
+  short_description: Challenge work and verify the real weaknesses
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
