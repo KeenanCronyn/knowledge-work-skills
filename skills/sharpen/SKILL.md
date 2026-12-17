@@ -1,6 +1,6 @@
 ---
 name: sharpen
-description: "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
+description: "Make a task deeper, not bigger, then rewrite the prompt. Use only when the user explicitly asks for Sharpen, /sharpen, or to sharpen a prompt or task. Do not trigger on ordinary requests to write, edit or improve something."
 ---
 
 I want a deeper version of this task, not a bigger one. Before rewriting it, do four things:

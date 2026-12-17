@@ -1,6 +1,6 @@
 # Worked examples and acceptance tests
 
-All examples below are fictional, for calibration only. Never import their prices, cost assumptions, adoption rates or approval thresholds into live work. These cases are acceptance specifications, not claims of live ChatGPT testing.
+All examples below are fictional, for calibration only. Never import their prices, cost assumptions, adoption rates or approval thresholds into live work. These cases are acceptance specifications, not claims of live testing in any AI tool.
 
 ## Worked example A: commercialisation before price
 
