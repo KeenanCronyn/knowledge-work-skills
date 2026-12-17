@@ -6,6 +6,7 @@ Based on the accessible installed skill, not the older adapted package. See LICE
 
 - Replaced assets/icon.svg with original 24px vector icon.
 - Removed unsupported upstream disable-model-invocation header and set policy.allow_implicit_invocation=false to preserve intended explicit-only invocation. SKILL.md body and description unchanged. Runtime interpretation not verified.
+- 17 December 2026: stated the explicit-only rule in the SKILL.md description, so it no longer depends on OpenAI-specific metadata. SKILL.md body unchanged.
 - Restored original upstream MIT license notice from prior package; installed copy had no license file.
 
 ## Public edition preparation

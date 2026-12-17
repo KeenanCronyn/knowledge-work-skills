@@ -22,6 +22,10 @@ Structural checks are not model-behaviour checks. No clean-account installation 
 | Stakeholder & Leadership Advisory | Help me prepare a decision meeting with teams that have competing priorities. Expect the relevant method and a useful artifact or next step. | Ordinary unrelated task; do not invoke a heavy workflow or perform unapproved actions. |
 | Evidence-Led Product Messaging | Turn this feature list into an evidence-led proposition and a proof plan. Expect the relevant method and a useful artifact or next step. | Ordinary unrelated task; do not invoke a heavy workflow or perform unapproved actions. |
 
+## Explicit-only skills
+
+Arena, Bro, Reframe and Sharpen should run only when asked for by name. In a fresh session, check that these do **not** start them: "Explain that more simply", "Reword this paragraph", "Improve this prompt", "Give me three options". Then check that asking by name does.
+
 ## Particularly important distinguishing behaviours
 
 - Grilling: ask independent decision-frontier questions with recommendations, wait for the user's answers and do not execute. Fetch verifiable facts directly if no sub-agent is available. Never claim a non-existent runner.

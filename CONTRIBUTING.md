@@ -2,6 +2,8 @@
 
 Keep changes small, useful and attributable. Use `skills/<name>/SKILL.md` as the core workflow and place substantial supporting detail in `references/`. Keep `catalogue.json` and the README catalogue aligned. Each skill must work alone; optional composition should be useful rather than required.
 
+Keep every skill usable in any AI tool without edits. Use only `name` and `description` in the `SKILL.md` header, do not name a specific AI product in the instructions, and make tool features such as sub-agents or web search optional, with a fallback. If a skill should run only on request, set `"activation": "explicit"` in `catalogue.json` and say "Use only when" in its description. `agents/openai.yaml` is optional display metadata; nothing may depend on it. The build checks these rules.
+
 1. State the problem or repeatable failure the change addresses, and why it belongs in a skill rather than the user's task prompt.
 2. Preserve the source/author and licence records. Link to an immutable source revision when known; distinguish adaptation from close port or original synthesis. Record what you changed, including examples and any platform-specific metadata.
 3. Provide a positive prompt, expected observable behaviour and a negative control. Do not claim that a test ran if it is only a specification.

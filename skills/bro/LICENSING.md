@@ -2,7 +2,7 @@
 
 **Close port** · Pstack / Lauren Tan
 
-Preserves the installed instruction body; adapts metadata and packaging. Explicit-only preference remains host-dependent.
+Preserves the installed instruction body; adapts metadata and packaging. The description states the explicit-only rule; how strictly it is followed depends on the tool.
 
 See the [source notes](SOURCE.md) for details. Retain all upstream notices. The MIT licence below covers Keenan Cronyn's original contributions only. Upstream materials retain their respective licences. References to books, podcasts or third-party methodologies confer no rights to those works.
 

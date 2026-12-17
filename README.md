@@ -6,6 +6,8 @@ A collection of small, composable agent skills for knowledge workers, product ma
 
 Seventeen standalone skills — from a plain-English explanation or a tough critique to customer research, product messaging and go-to-market strategy. You do not need to install the whole collection.
 
+**Works with any AI tool that supports the open [Agent Skills](https://agentskills.io/specification) format**, including Claude, ChatGPT, Claude Code, Codex, Gemini CLI, GitHub Copilot and Cursor. No editing needed. If your tool has no skills feature, you can [paste a skill in](docs/INSTALLATION.md#no-skills-feature).
+
 The aim is not to turn every question into a process. Use the smallest skill that helps, ask better questions, distinguish evidence from judgement, and make useful progress. A skill is not a substitute for expertise, access, judgement or consent.
 
 [Installation guide](docs/INSTALLATION.md) · [Credits](ACKNOWLEDGEMENTS.md) · [What changed](docs/UPSTREAM-COMPARISON.md) · [Licensing](LICENSING.md)
@@ -58,7 +60,9 @@ Not sure where to start? **Grilling** questions a decision you have not made yet
 3. Install using your AI tool's skills interface or appropriate skills directory. Ask explicitly by name or describe the problem. Do not rely on one invocation syntax across every platform.
 4. Start with the sample prompts; confirm that the workflow is being used and check its output. See [manual acceptance checks](docs/TESTING.md).
 
-Detailed installation and update guidance: [ChatGPT, Claude, Claude Code and Codex](docs/INSTALLATION.md).
+Detailed installation and update guidance for each tool: [Installation guide](docs/INSTALLATION.md).
+
+Most skills can start on their own when a task matches. **Arena, Bro, Reframe and Sharpen** are written to run only when you ask for them by name.
 
 ## A closer look: evidence-led product messaging
 
@@ -82,6 +86,7 @@ This project began with Lauren Tan's Pstack and Matt Pocock's skills. The origin
 
 ## Design principles
 
+- Tool-independent instructions: plain Markdown in the open Agent Skills format, with no product-specific steps.
 - Company-independent instructions; bring only authorised evidence at runtime.
 - Progressive reference loading, independent skill identities, optional composition.
 - Distinguish evidence, inference, hypotheses and decisions; never manufacture proof.

@@ -17,6 +17,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 FIXED_TIME = (2026, 1, 1, 0, 0, 0)
 ALLOWED_EXTENSIONS = {'.md', '.txt', '.yaml', '.yml', '.svg', ''}
+EXPLICIT_RULE = 'Use only when'
+PRODUCT_NAMES = re.compile(r'\b(?:ChatGPT|OpenAI|Codex|Claude|Anthropic|Gemini|Copilot|Cursor)\b')
 SECRET_PATTERNS = [
     re.compile(r'-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----'),
     re.compile(r'\b(?:ghp_|gho_|ghu_|ghs_|ghr_|github_pat_|sk-proj-|sk-ant-)[A-Za-z0-9_-]{20,}'),
@@ -49,23 +51,35 @@ def validate(root: Path) -> list[dict]:
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', name) or len(name) > 64:
             raise ValueError(f'invalid name: {name}')
         d = root / 'skills' / name
-        for required in ['SKILL.md', 'agents/openai.yaml', 'assets/icon.svg', row['provenance'], 'LICENSING.md']:
+        for required in ['SKILL.md', 'assets/icon.svg', row['provenance'], 'LICENSING.md']:
             if not (d / required).is_file():
                 raise ValueError(f'{name}: missing {required}')
-        metadata = frontmatter((d / 'SKILL.md').read_text(encoding='utf-8'))
+        skill_text = (d / 'SKILL.md').read_text(encoding='utf-8')
+        metadata = frontmatter(skill_text)
         desc = metadata['description']
         if metadata['name'] != name or not isinstance(desc, str) or not desc.strip() or len(desc) > 1024 or '<' in desc or '>' in desc:
             raise ValueError(f'{name}: invalid name/description')
-        config = yaml.safe_load((d / 'agents/openai.yaml').read_text(encoding='utf-8'))
-        if not isinstance(config.get('interface'), dict) or not config['interface'].get('display_name'):
-            raise ValueError(f'{name}: missing display name')
-        policy = config.get('policy', {})
-        if set(policy) != {'allow_implicit_invocation'} or not isinstance(policy['allow_implicit_invocation'], bool):
-            raise ValueError(f'{name}: invalid policy')
-        for key in ['icon_small', 'icon_large']:
-            icon = (d / config['interface'][key]).resolve()
-            if not icon.is_relative_to(d.resolve()) or not icon.is_file():
-                raise ValueError(f'{name}: missing or external icon')
+        product = PRODUCT_NAMES.search(skill_text)
+        if product:
+            raise ValueError(f'{name}: SKILL.md names a specific AI product ({product.group(0)}); keep instructions tool-neutral')
+        # Every tool reads the description, so an explicit-only rule must be stated there.
+        activation = row.get('activation')
+        if activation not in {'automatic', 'explicit'}:
+            raise ValueError(f'{name}: catalogue activation must be automatic or explicit')
+        if activation == 'explicit' and EXPLICIT_RULE not in desc:
+            raise ValueError(f'{name}: explicit-only skill must say "{EXPLICIT_RULE}" in its description')
+        # Optional display metadata for OpenAI tools. Other tools ignore it; no skill may depend on it.
+        openai_yaml = d / 'agents/openai.yaml'
+        if openai_yaml.is_file():
+            config = yaml.safe_load(openai_yaml.read_text(encoding='utf-8'))
+            if not isinstance(config.get('interface'), dict) or not config['interface'].get('display_name'):
+                raise ValueError(f'{name}: missing display name')
+            if config.get('policy') != {'allow_implicit_invocation': activation == 'automatic'}:
+                raise ValueError(f'{name}: OpenAI policy disagrees with catalogue activation')
+            for key in ['icon_small', 'icon_large']:
+                icon = (d / config['interface'][key]).resolve()
+                if not icon.is_relative_to(d.resolve()) or not icon.is_file():
+                    raise ValueError(f'{name}: missing or external icon')
         icon_path = d / 'assets/icon.svg'
         icon = icon_path.read_bytes()
         digest = hashlib.sha256(icon).hexdigest()

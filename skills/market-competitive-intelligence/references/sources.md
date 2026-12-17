@@ -12,7 +12,7 @@ Version 1.0; reviewed 3 December 2026. This is an original, company-independent 
 
 ## Deliberate adaptations
 
-- Use ChatGPT's available browsing, files and approved connectors rather than the Last30Days Python engine, API credentials, authenticated social scraping, external reranking or optional database/publishing features. This is not an implementation of that engine and cannot promise its source coverage.
+- Use whatever browsing, files and approved connectors the host tool provides rather than the Last30Days Python engine, API credentials, authenticated social scraping, external reranking or optional database/publishing features. This is not an implementation of that engine and cannot promise its source coverage.
 - Reject required competitor counts, inferred market share, simplistic feature winners, automatic weakness claims and universal refresh schedules. Match scope, product, geography, buyer use case and date.
 - Separate evidence, interpretation, readiness, approval and recommendation. Add a scope-aware evidence register, dated deltas, enterprise services and partner delivery distinctions, explicit review of own-company claims, win/loss denominators, disclosure of source gaps and external comparative-claim gates.
 - Use original procedures and examples. Do not assume catalogue recommendations are empirically validated or claim that using them yields a measured business outcome.

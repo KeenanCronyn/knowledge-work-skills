@@ -1,38 +1,68 @@
 # Installation and updates
 
-Review the source before enabling any external skill. Skills are instructions, not trusted system policy; they do not grant access to your data or automatically authorise actions. Installation features and availability depend on the product and account.
+These skills use the open [Agent Skills](https://agentskills.io/specification) format: a folder with a `SKILL.md` file and some supporting notes. They contain no scripts, need no API keys and work without editing in any tool that supports the format.
 
-## 1. Get the files
+Review any skill before you enable it. Skills are instructions; they do not give an AI tool access to your data or permission to act for you.
 
-Choose a ZIP from the [catalogue](../README.md), or clone/download the repository and build:
+## Choose your route
+
+| Your tool | What to do |
+|---|---|
+| A chat app with a skills page (Claude, ChatGPT) | [Upload a ZIP](#upload-a-zip) |
+| A coding agent (Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor and others) | [Copy a folder](#copy-a-folder) |
+| Anything else | [Paste a skill in](#no-skills-feature) |
+
+Pick one or two skills to start. You do not need the whole collection.
+
+## Upload a ZIP
+
+1. Download a skill's ZIP from the [catalogue](../README.md#find-the-right-skill). Do not unzip it.
+2. Open your tool's skills page and upload the ZIP:
+   - **Claude:** Plugins → Add → Upload plugin. In older versions: Customize → Skills → + → Create skill → Upload a skill. See the [Claude guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+   - **ChatGPT:** Skills, or Plugins → Skills, then Add → Upload from your computer. See the [ChatGPT guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
+3. Switch the skill on and ask for it by name in a new chat.
+
+Upload one skill at a time. The collection ZIP, `knowledge-work-skills-individual-zips.zip`, is only for downloading everything at once: extract it, then upload the ZIPs inside. Your plan or workspace administrator may limit uploads.
+
+## Copy a folder
+
+Download or clone this repository, then copy the whole folder for a skill, such as `skills/grilling/`, into your tool's skills folder. Keep the folder name the same as the skill name.
+
+| Tool | One project | All your projects |
+|---|---|---|
+| [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/` | `~/.claude/skills/` |
+| [Codex](https://developers.openai.com/codex/skills) | `.agents/skills/` | `~/.agents/skills/` |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `.agents/skills/` | `~/.agents/skills/` |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | `.agents/skills/` | `~/.agents/skills/` |
+| [Cursor](https://cursor.com/docs/skills) | `.agents/skills/` | `~/.cursor/skills/` |
+
+For another tool, look for "Agent Skills" in its documentation; many use `.agents/skills/`. Start a new session, then ask for the skill by name.
+
+## No skills feature
+
+Open the skill's `SKILL.md`, copy everything below the second `---` line, and paste it into your chat, project instructions or custom assistant. Add your task underneath. If the skill points to a file in `references/` that you need, paste that in too. Small skills such as Bro, Sharpen, Reframe and Grilling work well this way.
+
+## When skills start
+
+Most skills can start on their own when your task matches their description. Arena, Bro, Reframe and Sharpen say "use only when explicitly asked". Tools decide for themselves how closely to follow that, so switch a skill off if it starts when you don't want it.
+
+Each skill also includes `agents/openai.yaml`. This optional file gives OpenAI tools a display name, an icon and the same start rule. Other tools can ignore it, and you don't need to remove it.
+
+## Update
+
+Download the newer ZIP or folder and replace the old one using your tool's own controls. Avoid keeping two versions of a skill with the same name. Do not assume your tool picks up changes from GitHub by itself.
+
+## Check that it works
+
+In a new session, try one prompt that should use the skill and one that should not. See [manual testing](TESTING.md). If your tool shows which skill it is using, check that too: an answer that resembles the method does not prove the skill loaded.
+
+## Build the ZIPs yourself
 
 ```bash
 python -m pip install -r requirements-dev.txt
 python scripts/build.py
 ```
 
-The build outputs `dist/skills/<name>/skill.zip` (one top-level skill folder containing its `SKILL.md`), `dist/release/<name>.zip` (same archive with a distinct download name), a collection ZIP, and SHA-256 checksums. The collection ZIP is for transport, not a single skill upload. Extract it to get the independent ZIPs. No need to install all the skills.
+This creates `dist/release/<name>.zip` for each skill, a collection ZIP and SHA-256 checksums.
 
-## 2. ChatGPT
-
-For accounts with Skills enabled, open [Skills](https://chatgpt.com/skills) or Plugins → Skills. Use Add → Upload from your computer and select the ZIP for the skill. Review any upload or security warnings. The official documentation supports installation of standalone skills and workspace sharing. For explicit use, name the skill in the prompt or select it in the mention menu if your interface offers it. A multiple-file selection may be possible in your UI, but bulk import of a collection ZIP and automatic GitHub synchronisation have not been verified.
-
-[Official OpenAI guide: Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). The icon/metadata and invocation preferences are OpenAI-specific optional metadata, not a universal guarantee about activation or UI. Workspace administrators may restrict installation.
-
-## 3. Claude (web or desktop)
-
-According to the current [Claude help guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude), use Plugins → Add → Upload plugin for a skill ZIP, or Customize → Skills → Add/Create/Upload a skill in the older interface. Follow its prompts, enable the skill, and use the skill by name or ask a task that matches its description. See [custom skill packaging](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills) for the top-level-folder ZIP structure. Individual ZIPs are designed to match that structure; live upload and invocation were not tested in Claude. If the host rejects optional `agents/` metadata, copy the skill folder without `agents/` and re-zip the folder; do not remove sources, references or licence notices. No marketplace manifest is included.
-
-## 4. Claude Code and Codex
-
-Clone/download the repository, review a selected complete skill folder and copy it into the agent's skill directory. For project-local use, use `.claude/skills/<skill-name>/` (Claude Code) or `.agents/skills/<skill-name>/` (Codex). For user-wide use, follow the host's documented home-directory equivalents. Start a fresh session and request the skill by name. [OpenAI's CLI installation guide](https://developers.openai.com/api/reference/cli) lists these directory conventions and a GitHub CLI skill installer; check `gh skill install --help` for your installed CLI version and the repository support before using that optional method. Do not assume that CLI installation synchronises the web chat product's skills. This repository has not been tested with the GitHub skill installer.
-
-## 5. Update
-
-A tagged GitHub release is a versioned snapshot of the repository. Download the newer individual ZIP and use the host's supported update/reinstall controls, or replace the reviewed skill folder in your local coding-agent setup. Avoid keeping conflicting versions with identical skill names. Do not assume chat apps automatically pull future GitHub changes. For organisation-shared skills, use your workspace's own sharing and update controls; propagation semantics may differ.
-
-## 6. Check that it works
-
-Try a representative positive example and a negative control in a fresh session, preferably with no duplicate skill installed. Ask for observable outputs (e.g., Grilling should ask a round of questions and wait; Interrogate should assess evidence and risks rather than silently edit). Confirm the host's skill activation indication where available. An answer resembling the method is not proof the packaged instructions loaded.
-
-See [manual testing](TESTING.md). These instructions reflect documentation reviewed on 9 December 2026, not live tests across every host.
+Tool names, menus and folder locations were checked against public documentation on 17 December 2026. They can change, and these skills have not been live-tested in every tool listed.

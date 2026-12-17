@@ -1,6 +1,6 @@
 # Sources, provenance and limitations
 
-This is an independently authored knowledge-work synthesis for ChatGPT, not an exact port or a reproduction of books, proprietary research templates, podcast transcripts or source repositories. The public sources below were consulted during the build (2026-12-03); links may change. Their concepts inform original procedures and examples; no underlying proprietary content is bundled. Evidence for an interviewing or strategic method should not be confused with evidence that AI-assisted application improves business outcomes.
+This is an independently authored knowledge-work synthesis, not an exact port or a reproduction of books, proprietary research templates, podcast transcripts or source repositories. The public sources below were consulted during the build (2026-12-03); links may change. Their concepts inform original procedures and examples; no underlying proprietary content is bundled. Evidence for an interviewing or strategic method should not be confused with evidence that AI-assisted application improves business outcomes.
 
 | Source | Used for | Scope / limitation |
 |---|---|---|
